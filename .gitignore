@@ -1,0 +1,7 @@
+# Never commit domain-auth private keys or publisher tokens
+key.pem
+*.pem
+mcp-registry-auth
+!registry/mcp-registry-auth.EXAMPLE
+.mcp-auth/
+credentials/

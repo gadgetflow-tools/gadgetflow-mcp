@@ -1,0 +1,24 @@
+{
+  "name": "gadgetflow",
+  "description": "Gadget Flow MCP plugin marketplace. Install from https://bitbucket.org/thegadgetflow/gadgetflow-mcp.git",
+  "owner": {
+    "name": "Gadget Flow",
+    "url": "https://thegadgetflow.com"
+  },
+  "plugins": [
+    {
+      "name": "gadgetflow",
+      "source": ".",
+      "description": "Find gadgets, browse categories and read the Gadget Flow blog.",
+      "version": "1.0.0",
+      "category": "shopping",
+      "tags": [
+        "gadgets",
+        "products",
+        "shopping",
+        "reviews",
+        "mcp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "gadgetflow",
+  "displayName": "Gadget Flow",
+  "version": "1.0.0",
+  "description": "Find gadgets, browse categories and read the Gadget Flow blog.",
+  "author": {
+    "name": "Gadget Flow",
+    "url": "https://thegadgetflow.com"
+  },
+  "homepage": "https://thegadgetflow.com",
+  "keywords": [
+    "gadgets",
+    "products",
+    "shopping",
+    "reviews",
+    "mcp"
+  ]
+}

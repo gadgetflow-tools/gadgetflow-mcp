@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thegadgetflow/public",
+  "title": "Gadget Flow",
+  "description": "Find gadgets, browse categories and read the Gadget Flow blog.",
+  "version": "0.2.2",
+  "websiteUrl": "https://thegadgetflow.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thegadgetflow.com/mcp"
+    }
+  ]
+}

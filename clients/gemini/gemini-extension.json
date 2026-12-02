@@ -1,0 +1,11 @@
+{
+  "name": "gadgetflow",
+  "version": "1.0.0",
+  "description": "Find gadgets, browse categories and read the Gadget Flow blog.",
+  "mcpServers": {
+    "gadgetflow": {
+      "httpUrl": "https://thegadgetflow.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

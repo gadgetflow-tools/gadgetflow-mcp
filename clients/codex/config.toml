@@ -1,0 +1,10 @@
+# Add this table to ~/.codex/config.toml, or to a project-scoped
+# .codex/config.toml (trusted projects only).
+# Official source: https://developers.openai.com/codex/mcp
+# (retrieved 23 Nov 2026, Asia/Yerevan)
+#
+# Equivalent CLI:
+#   codex mcp add gadgetflow --url https://thegadgetflow.com/mcp
+
+[mcp_servers.gadgetflow]
+url = "https://thegadgetflow.com/mcp"

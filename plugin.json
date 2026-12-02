@@ -1,0 +1,9 @@
+{
+  "name": "gadgetflow",
+  "description": "Find gadgets, browse categories and read the Gadget Flow blog.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gadget Flow",
+    "url": "https://thegadgetflow.com"
+  }
+}

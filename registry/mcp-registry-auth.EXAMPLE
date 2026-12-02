@@ -1,0 +1,9 @@
+# EXAMPLE ONLY — do not upload this file and do not commit a real key.
+# Official HTTP proof, once generated, is a single line of the form:
+# v=MCPv1; k=ed25519; p=<base64-public-key>
+# Served at: https://thegadgetflow.com/.well-known/mcp-registry-auth
+# Content-Type: text/plain (no HTML, no redirect).
+#
+# Replace the placeholder below with a generated public key before
+# publishing the file at the URL above.
+v=MCPv1; k=ed25519; p=REPLACE_WITH_GENERATED_PUBLIC_KEY
