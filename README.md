@@ -10,7 +10,8 @@ This repository packages the Gadget Flow public MCP server so AI clients can con
 - **serverInfo:** `GadgetFlow (public)` v0.2.2
 - **Instructions from the server:** "Find gadgets, browse categories and read the Gadget Flow blog."
 - **Auth:** none. All seven tools are read-only (`readOnlyHint: true`).
-- **Repository:** https://bitbucket.org/thegadgetflow/gadgetflow-mcp
+- **Repository:** https://github.com/gadgetflow-tools/gadgetflow-mcp
+- **Issues and contributions:** use GitHub. [Bitbucket](https://bitbucket.org/thegadgetflow/gadgetflow-mcp) is a read-only mirror.
 
 Official registry namespace (domain-based): **`com.thegadgetflow/public`**. Publishing that name requires proving control of `thegadgetflow.com` with DNS or HTTP authentication. See [registry/mcp-registry-auth.EXAMPLE](registry/mcp-registry-auth.EXAMPLE) for the HTTP proof file format.
 
@@ -76,14 +77,12 @@ Add a remote server (no git repo required):
 claude mcp add --transport http gadgetflow https://thegadgetflow.com/mcp
 ```
 
-Or use the plugin from this public Bitbucket repository. Official Claude Code docs (Host and maintain a marketplace, retrieved 23 Nov 2026) say you can host a marketplace on GitLab, Bitbucket, or another git host. Give users the **full git URL**, not a shorthand:
+Or use the plugin from this public GitHub repository. Official Claude Code docs (Host and maintain a marketplace, retrieved 23 Nov 2026) say to give users the **full git URL**, not a shorthand:
 
 ```text
-/plugin marketplace add https://bitbucket.org/thegadgetflow/gadgetflow-mcp.git
+/plugin marketplace add https://github.com/gadgetflow-tools/gadgetflow-mcp.git
 /plugin install gadgetflow@gadgetflow
 ```
-
-For a private Bitbucket repo, official docs say to pass the SSH URL (`git@bitbucket.org:thegadgetflow/gadgetflow-mcp.git`) if that is how the machine already authenticates. A public HTTPS URL is the better default for a public plugin.
 
 Plugin files: `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json`.
 
@@ -123,7 +122,7 @@ Add a remote server:
 gemini mcp add --transport http gadgetflow https://thegadgetflow.com/mcp
 ```
 
-Or install the extension from a local checkout (`gemini-extension.json` uses the official `httpUrl` field). Official extension-install docs describe a GitHub repository URL or a local path; a Bitbucket URL is not documented. After cloning this repository, run `gemini extensions install /path/to/gadgetflow-mcp/clients/gemini`. Files: [clients/gemini/](clients/gemini/).
+Or install the extension from a local checkout (`gemini-extension.json` uses the official `httpUrl` field). Official extension-install docs describe a GitHub repository URL or a local path. After cloning this repository, run `gemini extensions install /path/to/gadgetflow-mcp/clients/gemini`. Files: [clients/gemini/](clients/gemini/).
 
 ### Codex CLI
 

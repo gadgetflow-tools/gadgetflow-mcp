@@ -1,6 +1,6 @@
 {
   "name": "gadgetflow",
-  "description": "Gadget Flow MCP plugin marketplace. Install from https://bitbucket.org/thegadgetflow/gadgetflow-mcp.git",
+  "description": "Gadget Flow MCP plugin marketplace. Install from https://github.com/gadgetflow-tools/gadgetflow-mcp.git",
   "owner": {
     "name": "Gadget Flow",
     "url": "https://thegadgetflow.com"

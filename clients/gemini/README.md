@@ -19,6 +19,6 @@ Install this extension from a **local path** (verified documented method):
 gemini extensions install /path/to/gadgetflow-mcp/clients/gemini
 ```
 
-Official `gemini extensions install` docs describe a **GitHub repository URL** or a local path. A Bitbucket git URL is not documented. After cloning this repository, install from the local `clients/gemini` path above.
+Official `gemini extensions install` docs describe a **GitHub repository URL** or a local path. After cloning https://github.com/gadgetflow-tools/gadgetflow-mcp, install from the local `clients/gemini` path above.
 
 The extension directory name should match `"name": "gadgetflow"`.
