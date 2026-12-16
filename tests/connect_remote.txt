@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Initialize the Gadget Flow MCP server at https://thegadgetflow.com/mcp and list tools. No secrets.
 
 The public /mcp URL is live in production. The expected serverInfo version (0.2.2) is the live server version, not this plugin package (1.0.0).

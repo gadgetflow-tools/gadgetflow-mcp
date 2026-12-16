@@ -13,7 +13,7 @@ This repository packages the Gadget Flow public MCP server so AI clients can con
 - **Repository:** https://github.com/gadgetflow-tools/gadgetflow-mcp
 - **Issues and contributions:** use GitHub. [Bitbucket](https://bitbucket.org/thegadgetflow/gadgetflow-mcp) is a read-only mirror.
 
-Official registry namespace (domain-based): **`com.thegadgetflow/public`**. Publishing that name requires proving control of `thegadgetflow.com` with DNS or HTTP authentication. See [registry/mcp-registry-auth.EXAMPLE](registry/mcp-registry-auth.EXAMPLE) for the HTTP proof file format.
+Official registry namespace (domain-based): **`com.thegadgetflow/public`**. Publishing that name requires proving control of `thegadgetflow.com` with DNS or HTTP authentication. See [registry/mcp-registry-auth.example.txt](registry/mcp-registry-auth.example.txt) for the HTTP proof file format.
 
 ## Limitations (read before installing)
 
@@ -143,7 +143,7 @@ Or install the extension from a local checkout (`gemini-extension.json` uses the
 codex mcp add gadgetflow --url https://thegadgetflow.com/mcp
 ```
 
-Or add the table in [clients/codex/config.toml](clients/codex/config.toml) to `~/.codex/config.toml`.
+Or add the table in [clients/codex/config.txt](clients/codex/config.txt) to `~/.codex/config.toml`.
 
 ## Tools (verified from tools/list on 16 December 2026, Asia/Yerevan)
 
@@ -171,7 +171,7 @@ Or add the table in [clients/codex/config.toml](clients/codex/config.toml) to `~
 From a checkout of this repository:
 
 ```bash
-python3 tests/connect_remote.py
+python3 tests/connect_remote.txt
 ```
 
 The script checks the live server and reports its `serverInfo` and tools. It was written when the server reported v0.2.2 with seven tools; on 16 December 2026 the server reported v0.6.1.
