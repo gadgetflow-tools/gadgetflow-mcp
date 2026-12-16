@@ -6,8 +6,8 @@ The published server URL is https://thegadgetflow.com/mcp, live in production as
 
 - The server is public, needs no login, and speaks Streamable HTTP at  
   https://thegadgetflow.com/mcp
-- `serverInfo` is `GadgetFlow (public)` v0.2.2.
-- Seven tools, all annotated `readOnlyHint: true`.
+- `serverInfo` is `GadgetFlow (public)` v0.6.1 (checked 16 December 2026, Asia/Yerevan).
+- All tools are annotated `readOnlyHint: true`: seven for every client, plus `gfl-mcp-show-products` for clients that support MCP app UI (checked 16 December 2026, Asia/Yerevan).
 - Simple shopper questions are answered.
 - USD prices in tool results have matched the live product pages where they were checked.
 - Claude.ai and ChatGPT custom connectors connect from Anthropic's and OpenAI's servers. The Gadget Flow Team connector on claude.ai already works with all 7 tools.
@@ -26,4 +26,4 @@ The published server URL is https://thegadgetflow.com/mcp, live in production as
 
 ## Buy links
 
-Product results include the Gadget Flow product page URL, not a retailer checkout URL. Agents can recommend products and send shoppers to Gadget Flow, but they cannot send a shopper directly to a store.
+Product results include the Gadget Flow product page URL, not a retailer checkout URL. Agents can link shoppers to Gadget Flow product pages, but they cannot send a shopper directly to a store.

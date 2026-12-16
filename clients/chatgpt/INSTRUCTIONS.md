@@ -12,7 +12,7 @@ Official docs: use ChatGPT on the web. Workspace permissions apply.
 
 1. Go to **ChatGPT Plugins**.
 2. Select the plus button, then **Add custom MCP server**.
-3. Name: `Gadget Flow`. Optional description: `Find gadgets, browse categories and read the Gadget Flow blog.`
+3. Name: `Gadget Flow`. Optional description: `Find the right gadget or gift fast. Filter by budget, category or brand, compare picks and share them.`
 4. Connection — Server URL: `https://thegadgetflow.com/mcp`
 5. Authentication: **No authentication**.
 6. Review the risk warning, select **I understand and want to continue**, then **Create as a plugin**.

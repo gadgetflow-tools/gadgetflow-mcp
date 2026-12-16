@@ -1,7 +1,7 @@
 {
   "name": "gadgetflow",
   "version": "1.0.0",
-  "description": "Find gadgets, browse categories and read the Gadget Flow blog.",
+  "description": "Find the right gadget or gift fast. Filter by budget, category or brand, compare picks and share them.",
   "mcpServers": {
     "gadgetflow": {
       "httpUrl": "https://thegadgetflow.com/mcp"
